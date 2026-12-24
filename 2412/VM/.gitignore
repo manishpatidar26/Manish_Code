@@ -1,0 +1,4 @@
+.terrafrom/
+*.tfstate
+*.gitignor
+*tfstate.backup
