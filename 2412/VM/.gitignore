@@ -2,3 +2,5 @@
 *.tfstate
 *.gitignor
 *tfstate.backup
+*.tfstate.*
+.terraform
