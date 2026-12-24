@@ -38,7 +38,6 @@ resource "azurerm_network_interface" "nic" {
   }
 }
 
-
 resource "azurerm_linux_virtual_machine" "vm" {
   name                = "vm-manish"
   resource_group_name = azurerm_resource_group.rg.name
@@ -51,6 +50,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
   network_interface_ids = [
     azurerm_network_interface.nic.id
   ]
+
 
   disable_password_authentication = false
 
