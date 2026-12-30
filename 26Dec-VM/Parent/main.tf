@@ -27,7 +27,7 @@ module "pip_module" {
 module "nsg_module" {
   source     = "../Child/NSG"
   child_nsg  = var.parent_nsg
-  depends_on = [module.rg_module]
+  depends_on = [module.rg_module, module.subnet_module]
 
 }
 

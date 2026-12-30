@@ -1,4 +1,4 @@
-resource "azurerm_network_security_group" "example" {
+resource "azurerm_network_security_group" "nsg" {
     for_each = var.child_nsg
   name                = each.value.name
   location            = each.value.location
